@@ -1,0 +1,25 @@
+
+
+.dinesh {
+  width: 200px;
+  background: #1e293b;
+  color: white;
+  height: 100vh;
+  position: fixed;
+  padding-top: 20px;
+}
+
+
+
+.dinesh a {
+  display: block;
+  color: #d1d4d4;
+  padding: 10px 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.dinesh a:hover {
+  background: #334155;
+  color: white;
+}
